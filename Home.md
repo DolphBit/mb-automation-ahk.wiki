@@ -11,12 +11,13 @@ Ein Klick auf das `E` ermöglicht das bearbeiten der Buchung.
 ![mstsc_dKjMqcuGUR](https://user-images.githubusercontent.com/2158550/180061108-3c819d88-54f2-4419-a185-95f0c01c2971.png)
 
 * `Name` gibt der Buchung eine Bezeichnung
-* `Verwendung` wenn angegebn, wird die folgende Verwendung gesetzt, mehr dazu später. 
-    * ⚠️ Die Verwendung muss in MB bereits exestieren!
+* `Verwendung` wenn angegeben, wird die folgende Verwendung gesetzt, mehr dazu später. 
+    * ⚠️ Die Verwendung muss in MB bereits existieren!
 * `Konto` die SKR03 Kontonummer, die verwendet werden soll.
     * ⚠️ Das Konto muss sichtbar sein bzw. existieren
-* `Steuersatz` der zu verwendene Steuersatz
-    * ⚠️ Hier unbedingt den richtigen auswählnen
+        * Zahlung auswählen und bearbeiten (F11), dann bei Steuerkonto unten auf "Weitere" (F2), dann unten auf "Sichtbarkeit bearbeiten" (F9) und dann das gewünscht Steuerkonto sichtbar machen (Standard und/oder Erweitert - beides geht)
+* `Steuersatz` der zu verwenden Steuersatz
+    * ⚠️ Hier unbedingt den richtigen auswählen
 
 ![mstsc_NevMkaZcK5](https://user-images.githubusercontent.com/2158550/180062222-8940432b-bf50-4461-8feb-469986944cf0.png)
 
