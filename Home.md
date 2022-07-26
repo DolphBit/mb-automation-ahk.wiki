@@ -13,7 +13,7 @@ Ein Klick auf das `E` ermöglicht das bearbeiten der Buchung.
 * `Name` gibt der Buchung eine Bezeichnung
 * `Verwendung` wenn angegeben, wird die folgende Verwendung gesetzt, mehr dazu später. 
     * ⚠️ Die Verwendung muss in MB bereits existieren!
-* `Konto` die SKR03 Kontonummer, die verwendet werden soll.
+* `Konto` die SKR03/04 Kontonummer, die verwendet werden soll.
     * ⚠️ Das Konto muss sichtbar sein bzw. existieren
         * Zahlung auswählen und bearbeiten (F11), dann bei Steuerkonto unten auf "Weitere" (F2), dann unten auf "Sichtbarkeit bearbeiten" (F9) und dann das gewünscht Steuerkonto sichtbar machen (Standard und/oder Erweitert - beides geht)
 * `Steuersatz` der zu verwenden Steuersatz
@@ -67,7 +67,7 @@ Die Verwendungen müssen 1 zu 1 dem der in MB entsprechen (wenn man diese setzen
 
 ![mstsc_PPy7sJuZK1](https://user-images.githubusercontent.com/2158550/180620328-c0819885-6e08-4526-be93-05cefcbcefde.gif)
 
-> ⚠️ Funktioniert derzeit nicht für Splittbuchung
+> ⚠️ Für Verwendungen bei Splittbuchungen muss die Checkbox aktiviert sein und die Positionsnummer (`1-x`, wobei `x` gleich Anzahl der Splittbuchungen ist) angegeben werden.
 
 ## Einstellungen
 
@@ -76,4 +76,5 @@ Die Verwendungen müssen 1 zu 1 dem der in MB entsprechen (wenn man diese setzen
 - `Programm Ordner Öffnen` öffnet den Ordner, wo die Einstellungen, Buchung und Log-Einträge gespeichert werden
 - `Warnung Buchungsperiode ignorieren` schließt automatisch das Warnung-Fenster nach dem speichern
 - `"Keine Werbung"-Modus` schließt automatisch die Fenster mit Werbung
+- `SKR04` die Anwendung wird SKR04 standard Konten verwenden, anstelle von SKR03 Konten (aktuell nur für Privatentnahme)
 
