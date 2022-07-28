@@ -78,3 +78,9 @@ Die Verwendungen müssen 1 zu 1 dem der in MB entsprechen (wenn man diese setzen
 - `"Keine Werbung"-Modus` schließt automatisch die Fenster mit Werbung
 - `SKR04` die Anwendung wird SKR04 standard Konten verwenden, anstelle von SKR03 Konten (aktuell nur für Privatentnahme)
 
+## Tastenkombinationen (Hotkeys)
+
+- `ESC`: Neuladen der Applikation und als _Killswitch_ um Automatisierung zu beenden
+- `STRG + ESC`: Beenden der Applikation (_Killswitch_)
+- `STRG + SHIFT + K`: Setzen von ausgewählter Verwendung (Vorsicht bei Splittbuchungen, erfordert korrekte Einstellung!)
+- `STRG + SHIFT + V`: Fügt Werte "bereinigt" ein, z.b. aus Excel und MB hat keine Probleme damit (bsp.: `1.254,45 €` -> `1254,45`)
