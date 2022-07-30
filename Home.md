@@ -77,6 +77,8 @@ Die Verwendungen müssen 1 zu 1 dem der in MB entsprechen (wenn man diese setzen
 - `Warnung Buchungsperiode ignorieren` schließt automatisch das Warnung-Fenster nach dem speichern
 - `"Keine Werbung"-Modus` schließt automatisch die Fenster mit Werbung
 - `SKR04` die Anwendung wird SKR04 standard Konten verwenden, anstelle von SKR03 Konten (aktuell nur für Privatentnahme)
+- `Verzögerung der Automation` wie viele Sekunden (Standard 1sek) gewartet werden soll, bis die Automatisierung gestartet werden soll
+    - 📝 Dadurch kann im remote desktop die Maus noch aus dem Fenster bewegt werden, ohne Probleme zu verursachen
 
 ## Tastenkombinationen (Hotkeys)
 
